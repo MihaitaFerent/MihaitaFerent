@@ -32,7 +32,7 @@ I enjoy learning by building things, and right now I'm especially curious about:
 
 ---
  
-<h2 align="center"><code>let's talk?</code></h2>
+<h2 align="center"><code>📧 let's talk?</code></h2>
  
 <div align="center">
 <a href="https://www.linkedin.com/in/mihaita-ferent"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
