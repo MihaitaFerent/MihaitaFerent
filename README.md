@@ -15,7 +15,7 @@ I enjoy learning by building things, and right now I'm especially curious about:
 - 🔐 **Cybersecurity**
 - 🎮 **Game development**
 
---- 
+---
 
 <h2 align="center"><code>💻 tech stack</code></h2>
  
